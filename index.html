@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SS Burgers | Las mejores hamburguesas de Hurlingham</title>
+  <meta name="description" content="Hamburguesas artesanales en Hurlingham. Delivery de viernes a domingo y feriados 19-23 hs. ¡Pedí ya por WhatsApp!"/>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #111;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 100;
+      background: rgba(0,0,0,0.85);
+      backdrop-filter: blur(8px);
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: 'Bebas Neue', cursive;
+      font-size: 2.8rem;
+      color: #ff4d00;
+      letter-spacing: 2px;
+    }
+
+    .logo span {
+      color: #ffd700;
+    }
+
+    .btn-whatsapp {
+      background: #25D366;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      transition: all 0.3s;
+    }
+
+    .btn-whatsapp:hover {
+      background: #20b858;
+      transform: translateY(-2px);
+    }
+
+    .hero {
+      height: 100vh;
+      min-height: 700px;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                  url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 5%;
+    }
+
+    .hero-content h1 {
+      font-family: 'Bebas Neue', cursive;
+      font-size: clamp(3.5rem, 12vw, 9rem);
+      line-height: 0.9;
+      margin-bottom: 1.5rem;
+      color: #fff;
+      text-shadow: 4px 4px 12px #000;
+    }
+
+    .hero-content h1 span {
+      color: #ff4d00;
+    }
+
+    .hero-content p {
+      font-size: 1.4rem;
+      max-width: 600px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .btn-primary {
+      background: #ff4d00;
+      color: white;
+      padding: 1rem 2.5rem;
+      border-radius: 50px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.3s;
+    }
+
+    .btn-primary:hover {
+      background: #e03e00;
+      transform: scale(1.08);
+    }
+
+    section {
+      padding: 5rem 5%;
+    }
+
+    h2 {
+      font-family: 'Bebas Neue', cursive;
+      font-size: 4.5rem;
+      text-align: center;
+      margin-bottom: 3rem;
+      color: #ff4d00;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .burger-card {
+      background: #1a1a1a;
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .burger-card:hover {
+      transform: translateY(-15px);
+      box-shadow: 0 20px 40px rgba(255,77,0,0.3);
+    }
+
+    .burger-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    .burger-info {
+      padding: 1.8rem;
+      text-align: center;
+    }
+
+    .burger-info h3 {
+      font-size: 1.8rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .price {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #ffd700;
+      margin: 1rem 0;
+    }
+
+    .footer {
+      background: #000;
+      text-align: center;
+      padding: 3rem 5%;
+      font-size: 0.95rem;
+      color: #aaa;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        min-height: 80vh;
+      }
+      h2 {
+        font-size: 3.5rem;
+      }
+      .hero-content h1 {
+        font-size: 5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">SS<span>BURGERS</span></div>
+    <a href="https://wa.me/5411137600266?text=Hola!%20Quiero%20hacer%20un%20pedido%20😋" target="_blank" class="btn-whatsapp">
+      📲 Pedir por WhatsApp
+    </a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>LAS MEJORES <span>BURGERS</span><br>DE HURLINGHAM</h1>
+      <p>450 grs de pura felicidad en cada mordida 🍔🔥<br>Delivery viernes a domingos y feriados 19–23 hs</p>
+      <a href="https://wa.me/5411137600266?text=Hola!%20Quiero%20ver%20el%20menú%20y%20hacer%20mi%20pedido" class="btn-primary">¡Pedí ahora!</a>
+    </div>
+  </section>
+
+  <section id="menu">
+    <h2>Nuestras <span>Estrellas</span></h2>
+    <div class="menu-grid">
+      <div class="burger-card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Classic Burger">
+        <div class="burger-info">
+          <h3>Classic SS</h3>
+          <p>Carne 200g, cheddar, bacon, lechuga, tomate, cebolla caramelizada y salsa SS</p>
+          <div class="price">$8.900</div>
+        </div>
+      </div>
+
+      <div class="burger-card">
+        <img src="https://images.unsplash.com/photo-1585238342026-85b3e41b4628?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Doble Cheddar">
+        <div class="burger-info">
+          <h3>Doble Cheddar Explosion</h3>
+          <p>Doble carne 150g c/u, triple cheddar, cebolla crispy y salsa secreta</p>
+          <div class="price">$11.500</div>
+        </div>
+      </div>
+
+      <div class="burger-card">
+        <img src="https://images.unsplash.com/photo-1594377036356-9d1f2c8e3b0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cajita McQueen">
+        <div class="burger-info">
+          <h3>Cajita McQueen Ed. Limitada</h3>
+          <p>450g de felicidad + papas + bebida + sorpresa coleccionable</p>
+          <div class="price">$16.800</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div style="text-align:center; padding: 4rem 5%; background:#1a1a1a;">
+    <h2 style="font-size:3.5rem; margin-bottom:2rem;">¿Listo para probarlas?</h2>
+    <a href="https://wa.me/5411137600266?text=Hola%20SS%20Burgers!%20Quiero%20pedir..." class="btn-primary" style="font-size:1.6rem; padding:1.3rem 3.5rem;">
+      PEDIR POR WHATSAPP
+    </a>
+  </div>
+
+  <footer class="footer">
+    <p>SS Burgers © 2026 - Hurlingham, Buenos Aires<br>
+    Delivery: viernes a domingos y feriados 19 a 23 hs<br>
+    WhatsApp: <a href="https://wa.me/5411137600266" style="color:#ff4d00;">+54 11 1376-00266</a></p>
+  </footer>
+
+</body>
+</html>
